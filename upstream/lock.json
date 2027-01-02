@@ -1,18 +1,18 @@
 {
   "upstreamRepo": "https://github.com/pmndrs/jotai.git",
   "track": "latest-tag",
-  "ref": "v2.20.1",
-  "commit": "ddd36007f99903a2258ee47bcd4490ad4589602e",
-  "syncedAt": "2026-06-14T05:13:21.611Z",
+  "ref": "v3.1.2",
+  "commit": "5b24eb7e574ad235f8182748ffc3b57e47e16305",
+  "syncedAt": "2027-01-02T10:33:26.583Z",
   "counts": {
-    "totalMdx": 69,
+    "totalMdx": 71,
     "core": 4,
     "basics": 4,
-    "guides": 18,
+    "guides": 19,
     "recipes": 12,
     "utilities": 10,
     "extensions": 14,
-    "tools": 4,
+    "tools": 5,
     "third-party": 3
   }
 }
